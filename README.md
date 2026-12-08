@@ -8,6 +8,7 @@ Nix packages for [ICPC Tools](https://github.com/icpctools/icpctools), built fro
 | `icpc-presentation`       | `presentations-<v>.zip`     | `presentation-client`    |
 | `icpc-presentation-admin` | `presentationAdmin-<v>.zip` | `presentation-admin`     |
 | `icpc-resolver`           | `resolver-<v>.zip`          | `resolver`, `awards`     |
+| `icpc-coachview`          | `coachview-<v>.zip`         | `coachview`              |
 
 The packages are listed in `tools.nix`. Adding another tool is a new entry there followed by `./update.sh`.
 
@@ -30,6 +31,8 @@ presentation-client https://cds.example/api/contests/<id> <user> <password>
 ```
 
 The JVM heap is `-Xmx4096m`; override with `pkgs.icpc-presentation.override { maxHeapSize = "8192m"; }`.
+
+`coachview` takes the same arguments as `presentation-client`.
 
 `presentation-admin` and `awards` are SWT applications and only run on `x86_64-linux`.
 

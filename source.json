@@ -3,6 +3,7 @@
   "repo": "icpctools",
   "version": "2.8.1486",
   "hashes": {
+    "coachview": "sha256-vGNtyFYlD4spdSgV0/5ldax5UsrCPKsS3+qfJrLL3iY=",
     "presentations": "sha256-Nz93F9oZAZ7NKBWhMg32eXk8tyYV29pAD5Fgb/WOxeg=",
     "presentationAdmin": "sha256-U2Z2b0ErvxD/agcWMqObdFtynAbFRVVIWO5TnfK83Pg=",
     "resolver": "sha256-zQE/phpgi7fNZSrRPcLPj6KG3G+IOoUwKnRnUF2094s="

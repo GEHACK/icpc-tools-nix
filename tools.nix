@@ -24,4 +24,11 @@
     };
     usesSwt = true;
   };
+
+  icpc-coachview = {
+    archive = "coachview";
+    description = "ICPC Tools coach view";
+    mainProgram = "coachview";
+    programs.coachview = "org.icpc.tools.coachview.CoachView";
+  };
 }
